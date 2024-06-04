@@ -1,4 +1,6 @@
 # Önemli Notlar
+## run arbitrary instruction:
+https://five-embeddev.com/riscv-debug-spec/v0.13-release/debug_module.html#:~:text=Provide%20a%20Program%20Buffer%20to%20force%20the%20hart%20to%20execute%20arbitrary%20instructions.
 ## `csr_t::verify_permission`'ın, yazılabilirlik için neden sadece `csr[11:10]` alanını kontrol ettiği
 ![image](https://github.com/farukyld/spike-cosim/assets/120921965/d0b13269-b3da-4bfc-9a9e-ffc92175bb6b)
 riscv privileged isa spec. versiyon 20211203 sayfa 6 (pdf'te 20) ilk paragraf
